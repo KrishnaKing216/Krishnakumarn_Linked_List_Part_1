@@ -1,3 +1,8 @@
+/*
+Nandan Krishnakumar
+Linked List Part 1 - Galbraith C++/Data Structures
+12/16/26 2:02 PM
+*/
 #include <iostream>
 #include "Student.h"
 #include "Node.h"
